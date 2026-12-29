@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Boy's Lunch Bag — Chapter 04 of 12 — The Eyes of the Eagle</title>
+<meta name="description" content="An illustrated retelling of the life of Jesus, seen through the eyes of a bald eagle over Galilee — by Chris Kuo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-deep:#1B4B66; --sky-bright:#3E86A0; --sun-gold:#F2A93B;
+  --cloud:#F7F9FB; --ink:#1E2A32; --leaf-teal:#2E8B7E; --danger:#C25B4A;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;font-family:'Nunito',sans-serif;color:var(--ink);
+  background:linear-gradient(180deg, var(--sky-deep) 0%, var(--sky-bright) 55%, #7FB8C9 100%);
+  min-height:100vh;
+}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;}
+a{color:inherit;}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 60px;}
+header.site{
+  display:flex;align-items:center;justify-content:space-between;
+  color:#fff;margin-bottom:18px;flex-wrap:wrap;gap:10px;
+}
+header.site a.brand{font-family:'Baloo 2';font-weight:700;font-size:1.15rem;text-decoration:none;color:#fff;}
+header.site nav a{
+  color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;
+  background:rgba(10,30,40,.28);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:8px 16px;margin-left:8px;display:inline-block;
+}
+header.site nav a.quiz{background:var(--sun-gold);color:#4A2E00;border:none;}
+
+.panel{background:var(--cloud);border-radius:24px;padding:28px 26px 24px;box-shadow:0 10px 0 rgba(10,40,55,.28);}
+.panel + .panel{margin-top:18px;}
+.eyebrow{font-weight:800;color:var(--leaf-teal);font-size:.78rem;letter-spacing:.4px;margin:0 0 6px;}
+
+/* hero (landing page only) */
+.hero{text-align:center;color:#fff;padding:30px 10px 10px;}
+.hero .by{font-weight:700;opacity:.85;font-size:.9rem;}
+.hero h1{font-size:2.1rem;margin:6px 0 4px;}
+.hero h1 em{font-style:italic;}
+.hero .subtitle{font-size:1.2rem;font-weight:700;opacity:.95;margin:0 0 18px;}
+.hero p.lede{max-width:56ch;margin:0 auto 22px;line-height:1.7;font-weight:600;opacity:.95;}
+.hero .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;}
+
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:14px;}
+.toc-card{
+  display:block;text-decoration:none;background:#fff;border-radius:14px;padding:14px 16px;
+  border:1px solid #E4EBEE;color:var(--ink);
+}
+.toc-card:hover{border-color:var(--sky-bright);}
+.toc-card .n{font-family:'Baloo 2';color:var(--sky-deep);font-weight:700;font-size:.85rem;}
+.toc-card .t{font-weight:800;margin-top:2px;}
+
+button, a.btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1rem;
+  border:none;border-radius:999px;padding:12px 26px;cursor:pointer;
+  background:var(--sun-gold);color:#4A2E00;box-shadow:0 4px 0 #C9852A;
+  text-decoration:none;display:inline-block;
+}
+a.btn.secondary{background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.7);}
+
+/* chapter reading page */
+.chapter-text{font-size:1.08rem;line-height:1.75;}
+.chapter-text p{margin:0 0 14px;}
+.chapter-text p:last-child{margin-bottom:0;}
+.chapter-text img.chapter-illustration{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #E4EBEE;display:block;}
+.chapter-text hr.scene-break{border:none;text-align:center;margin:22px 0;height:1.2em;color:var(--sky-bright);font-size:1.1rem;letter-spacing:10px;}
+.chapter-text hr.scene-break::before{content:"\2022 \2022 \2022";}
+.chapter-text blockquote{margin:16px 8px;padding:12px 18px;border-left:4px solid var(--sun-gold);background:#FCF6E8;border-radius:0 10px 10px 0;font-style:italic;font-weight:700;color:#5C4419;}
+
+.chapternav{display:flex;justify-content:space-between;gap:10px;margin-top:8px;flex-wrap:wrap;}
+.chapternav a{
+  flex:1;min-width:140px;text-decoration:none;background:#fff;border:1px solid #E4EBEE;
+  border-radius:14px;padding:12px 16px;color:var(--ink);
+}
+.chapternav a:hover{border-color:var(--sky-bright);}
+.chapternav .dir{font-size:.75rem;font-weight:800;color:var(--leaf-teal);}
+.chapternav .lbl{font-weight:800;}
+.chapternav a.next{text-align:right;}
+
+.quiz-cta{
+  margin-top:20px;background:linear-gradient(180deg,#FFF6E4,#FCEFD6);
+  border:2px solid var(--sun-gold);border-radius:18px;padding:20px 22px;text-align:center;
+}
+.quiz-cta h3{margin:0 0 6px;color:#7A4A0A;}
+.quiz-cta p{margin:0 0 14px;font-weight:700;color:#8A5B18;}
+
+footer.note{text-align:center;color:#E7F1F5;font-size:.78rem;margin-top:26px;line-height:1.6;}
+footer.note a{color:#fff;font-weight:700;}
+
+@media (max-width:480px){
+  header.site{flex-direction:column;align-items:flex-start;}
+  .panel{padding:20px 16px;}
+}
+
+.read-aloud{
+  background:#fff;border:1px solid #E4EBEE;border-radius:14px;
+  padding:12px 16px;margin:0 0 18px;display:flex;align-items:center;
+  gap:10px;flex-wrap:wrap;
+}
+.read-aloud .ra-btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:.85rem;
+  border:none;border-radius:999px;padding:8px 16px;cursor:pointer;
+  background:var(--sun-gold);color:#4A2E00;box-shadow:0 3px 0 #C9852A;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.read-aloud .ra-btn:hover{transform:translateY(-1px);}
+.read-aloud .ra-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #C9852A;}
+.read-aloud .ra-btn.secondary{background:transparent;color:var(--sky-deep);box-shadow:none;border:2px solid #DCE5E9;}
+.read-aloud .ra-btn:disabled{opacity:.45;cursor:not-allowed;transform:none;}
+.read-aloud select{
+  font-family:'Nunito';font-size:.82rem;font-weight:600;color:var(--ink);
+  border:2px solid #DCE5E9;border-radius:10px;padding:6px 8px;max-width:180px;
+}
+.read-aloud .ra-speed{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:var(--sky-deep);}
+.read-aloud .ra-speed input{accent-color:var(--sun-gold);}
+.read-aloud .ra-status{font-size:.78rem;color:#6C808A;font-weight:700;margin-left:auto;}
+.read-aloud .ra-unsupported{font-size:.85rem;color:#6C808A;font-weight:600;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="../index.html">🦅 The Eyes of the Eagle</a>
+  <nav>
+      <a data-all-books href="../../index.html">All books</a>
+      <a data-lang-zh href="../zh/chapters/chapter-04.html" lang="zh-Hant" style="background:#fff;color:#1B4B66;border:none;">繁體</a>
+      <a data-lang-zhs href="../zh-hans/chapters/chapter-04.html" lang="zh-Hans" style="background:#fff;color:#1B4B66;border:none;">简体</a>
+    <a href="../index.html">Read the Book</a>
+    <a class="quiz" href="../fly.html">🦅 Fly to get stars</a>
+  </nav>
+</header>
+
+<div class="panel">
+  <p class="eyebrow">CHAPTER 04 OF 12</p>
+  <h1 style="margin:0 0 16px;color:var(--sky-deep);">A Little Boy's Lunch Bag</h1>
+  <div class="read-aloud" id="readAloud">
+    <button class="ra-btn" id="raPlay">▶️ Read aloud</button>
+    <button class="ra-btn secondary" id="raPause" disabled>⏸️ Pause</button>
+    <button class="ra-btn secondary" id="raStop" disabled>⏹️ Stop</button>
+    <select id="raVoice" title="Choose a voice"></select>
+    <label class="ra-speed">Speed
+      <input type="range" id="raSpeed" min="0.6" max="1.2" step="0.1" value="0.9">
+    </label>
+    <span class="ra-status" id="raStatus"></span>
+  </div>
+  <div class="chapter-text">
+    <img class="chapter-illustration" src="../images/ch04/ch04_fig1.jpg" alt="Illustration for Chapter 4" loading="lazy">
+<p>People loved listening to my Master tell stories. They always wanted Him to say more. But happy moments always seem to pass the fastest. Before we knew it, the setting sun had painted the horizon orange-red, and the evening sky had begun to glow.</p>
+<p>My Master asked the disciples beside Him what they should give the crowd to eat. Some of them answered that even if they sent everyone home to find food, it would take a long time for the entire crowd to disperse. The disciples began asking whether anyone among the people had brought food. Very few had.</p>
+<p>Then a little boy stepped forward, carrying his own small lunch bag. His mother had prepared it for him. Inside were five small loaves of bread and two fish.</p>
+<p>I almost wanted to swoop down and stop him, because he clearly had no idea how many people were there. From high above, I could see them covering the hills and filling the valley.</p>
+<p>“How could so little food possibly feed so many people?”</p>
+<p>Yet the boy's simple offering seemed to please my Master greatly. My Master took his lunch bag. He gave thanks, then broke the loaves and divided the fish, handing them to His disciples. The disciples began distributing the food among the people.</p>
+<p>I expected them to run out almost immediately. But the food kept moving. One portion after another. One pair of hands after another. From the hands of the disciples into the hands of the crowd.</p>
+<p>I circled above the hillside, watching. Some people stared in amazement at the food in their hands. Others simply lowered their heads and ate quietly. The fragrance of warm bread and fish spread across the hillside.</p>
+<p>Before long, everyone had eaten their fill. The children got up and gathered together to play. The adults sat in small groups, watching the last light of the setting sun fade in the west.</p>
+<p>Still, I did not understand. There had been only five loaves and two fish. How could there possibly have been enough for so many?</p>
+<p>My Master did not hurry away. Instead, He told the disciples to gather the remaining pieces so that nothing would be wasted.</p>
+<p>The disciples moved through the crowd, gathering what was left, one piece at a time.</p>
+<p>I watched from above. One basket. Then another. And another. Until, at last, they had filled twelve baskets.</p>
+<p>My eyes widened. Five loaves. Two fish. Such a small amount of food had fed so many people—and twelve baskets were still left over.</p>
+<hr class="scene-break">
+<p>My Master often prayed alone in the early morning. Sometimes in the forest. Sometimes on a mountain. Only after He had finished praying would He go with His disciples into one village after another.</p>
+<p>He seemed very happy living among human beings. He told them stories. He healed them. He stayed with them. But He was also often sorrowful because of them.</p>
+<p>I heard Him praying for those people. Sometimes I could not understand why He prayed. From where I watched, it seemed that nothing changed immediately after He prayed. The people still argued. The sick still needed healing. Those who opposed Him still came looking for Him.</p>
+<p>Yet, little by little, I began to notice something strange. After my Master prayed, He Himself seemed different. He became quieter. More steadfast. More courageous. He was able to face each new day. Even when people accused Him harshly, He did not turn away.</p>
+<p>And I began to understand one thing: Everything my Master did seemed to begin with those quiet moments of prayer. And so I began to wonder:</p>
+<p>What would human beings do to my Master next?</p>
+  </div>
+</div>
+
+<div class="quiz-cta">
+  <h3>🌟 Finished this chapter?</h3>
+  <p>Fly over and answer five questions about "A Little Boy's Lunch Bag" to earn stars!</p>
+  <a class="btn" href="../fly.html?ch=4">Fly to get stars</a>
+</div>
+
+<div class="chapternav">
+  <a class="prev" href="chapter-03.html"><div class="dir">&larr; Previous</div><div class="lbl">The Story of Centurion</div></a>
+  <a class="next" href="chapter-05.html"><div class="dir">Next &rarr;</div><div class="lbl">The Wind and the Sea Were Still</div></a>
+</div>
+<footer class="note">The Eyes of the Eagle: See the Glory · by Chris Kuo</footer>
+</div>
+<script>
+(function(){
+  var btnPlay = document.getElementById('raPlay');
+  var btnPause = document.getElementById('raPause');
+  var btnStop = document.getElementById('raStop');
+  var voiceSelect = document.getElementById('raVoice');
+  var speedInput = document.getElementById('raSpeed');
+  var status = document.getElementById('raStatus');
+  var bar = document.getElementById('readAloud');
+
+  if(!('speechSynthesis' in window)){
+    bar.innerHTML = '<span class="ra-unsupported">Read-aloud isn\'t supported in this browser. Try Chrome, Safari, or Edge.</span>';
+    return;
+  }
+
+  var textEl = document.querySelector('.chapter-text');
+  var chapterText = textEl.innerText || textEl.textContent;
+  var utterance = null;
+  var voices = [];
+
+  function populateVoices(){
+    voices = window.speechSynthesis.getVoices().filter(function(v){ return v.lang.indexOf('en') === 0; });
+    if(voices.length === 0) voices = window.speechSynthesis.getVoices();
+    voiceSelect.innerHTML = '';
+    voices.forEach(function(v, i){
+      var opt = document.createElement('option');
+      opt.value = i;
+      opt.textContent = v.name + (v.lang ? ' (' + v.lang + ')' : '');
+      voiceSelect.appendChild(opt);
+    });
+    var preferredIdx = voices.findIndex(function(v){
+      return /Samantha|Google US English|Microsoft Aria|Natural/i.test(v.name);
+    });
+    if(preferredIdx >= 0) voiceSelect.value = preferredIdx;
+  }
+  populateVoices();
+  if(window.speechSynthesis.onvoiceschanged !== undefined){
+    window.speechSynthesis.onvoiceschanged = populateVoices;
+  }
+
+  function setPlayingUI(playing, paused){
+    btnPlay.disabled = playing && !paused;
+    btnPause.disabled = !playing;
+    btnStop.disabled = !playing;
+    btnPause.textContent = paused ? '▶️ Resume' : '⏸️ Pause';
+    status.textContent = playing ? (paused ? 'Paused' : 'Reading…') : '';
+  }
+
+  btnPlay.addEventListener('click', function(){
+    window.speechSynthesis.cancel();
+    utterance = new SpeechSynthesisUtterance(chapterText);
+    var idx = parseInt(voiceSelect.value, 10);
+    if(voices[idx]) utterance.voice = voices[idx];
+    utterance.rate = parseFloat(speedInput.value);
+    utterance.onend = function(){ setPlayingUI(false, false); };
+    utterance.onerror = function(){ setPlayingUI(false, false); };
+    window.speechSynthesis.speak(utterance);
+    setPlayingUI(true, false);
+  });
+
+  btnPause.addEventListener('click', function(){
+    if(window.speechSynthesis.paused){
+      window.speechSynthesis.resume();
+      setPlayingUI(true, false);
+    } else {
+      window.speechSynthesis.pause();
+      setPlayingUI(true, true);
+    }
+  });
+
+  btnStop.addEventListener('click', function(){
+    window.speechSynthesis.cancel();
+    setPlayingUI(false, false);
+  });
+
+  window.addEventListener('beforeunload', function(){
+    window.speechSynthesis.cancel();
+  });
+})();
+</script>
+</body>
+</html>

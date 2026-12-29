@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Eyes of the Eagle: See the Glory — by Chris Kuo</title>
+<meta name="description" content="An illustrated retelling of the life of Jesus, seen through the eyes of a bald eagle over Galilee — by Chris Kuo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-deep:#1B4B66; --sky-bright:#3E86A0; --sun-gold:#F2A93B;
+  --cloud:#F7F9FB; --ink:#1E2A32; --leaf-teal:#2E8B7E; --danger:#C25B4A;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;font-family:'Nunito',sans-serif;color:var(--ink);
+  background:linear-gradient(180deg, var(--sky-deep) 0%, var(--sky-bright) 55%, #7FB8C9 100%);
+  min-height:100vh;
+}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;}
+a{color:inherit;}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 60px;}
+header.site{
+  display:flex;align-items:center;justify-content:space-between;
+  color:#fff;margin-bottom:18px;flex-wrap:wrap;gap:10px;
+}
+header.site a.brand{font-family:'Baloo 2';font-weight:700;font-size:1.15rem;text-decoration:none;color:#fff;}
+header.site nav a{
+  color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;
+  background:rgba(10,30,40,.28);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:8px 16px;margin-left:8px;display:inline-block;
+}
+header.site nav a.quiz{background:var(--sun-gold);color:#4A2E00;border:none;}
+
+.panel{background:var(--cloud);border-radius:24px;padding:28px 26px 24px;box-shadow:0 10px 0 rgba(10,40,55,.28);}
+.panel + .panel{margin-top:18px;}
+.eyebrow{font-weight:800;color:var(--leaf-teal);font-size:.78rem;letter-spacing:.4px;margin:0 0 6px;}
+
+/* hero (landing page only) */
+.hero{
+  position:relative;text-align:center;color:#fff;padding:60px 10px 40px;
+  border-radius:24px;overflow:hidden;isolation:isolate;
+  background-image:url('images/hero-bg.jpg');
+  background-size:cover;background-position:center 45%;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg, rgba(9,20,30,.45) 0%, rgba(9,20,30,.35) 45%, rgba(9,20,30,.75) 100%);
+}
+.hero .by, .hero h1, .hero .subtitle, .hero p.lede{text-shadow:0 2px 10px rgba(0,0,0,.55);}
+.hero .by{font-weight:700;opacity:.85;font-size:.9rem;}
+.hero h1{font-size:2.1rem;margin:6px 0 4px;}
+.hero h1 em{font-style:italic;}
+.hero .subtitle{font-size:1.2rem;font-weight:700;opacity:.95;margin:0 0 18px;}
+.hero p.lede{max-width:56ch;margin:0 auto 22px;line-height:1.7;font-weight:600;opacity:.95;}
+.hero .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;}
+
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:14px;}
+.toc-card{
+  display:block;text-decoration:none;background:#fff;border-radius:14px;padding:14px 16px;
+  border:1px solid #E4EBEE;color:var(--ink);
+}
+.toc-card:hover{border-color:var(--sky-bright);}
+.toc-card .n{font-family:'Baloo 2';color:var(--sky-deep);font-weight:700;font-size:.85rem;}
+.toc-card .t{font-weight:800;margin-top:2px;}
+
+button, a.btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1rem;
+  border:none;border-radius:999px;padding:12px 26px;cursor:pointer;
+  background:var(--sun-gold);color:#4A2E00;box-shadow:0 4px 0 #C9852A;
+  text-decoration:none;display:inline-block;
+}
+a.btn.secondary{background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.7);}
+
+/* chapter reading page */
+.chapter-text{font-size:1.08rem;line-height:1.75;}
+.chapter-text p{margin:0 0 14px;}
+.chapter-text p:last-child{margin-bottom:0;}
+.chapter-text img.chapter-illustration{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #E4EBEE;display:block;}
+.chapter-text hr.scene-break{border:none;text-align:center;margin:22px 0;height:1.2em;color:var(--sky-bright);font-size:1.1rem;letter-spacing:10px;}
+.chapter-text hr.scene-break::before{content:"\2022 \2022 \2022";}
+.chapter-text blockquote{margin:16px 8px;padding:12px 18px;border-left:4px solid var(--sun-gold);background:#FCF6E8;border-radius:0 10px 10px 0;font-style:italic;font-weight:700;color:#5C4419;}
+
+.chapternav{display:flex;justify-content:space-between;gap:10px;margin-top:8px;flex-wrap:wrap;}
+.chapternav a{
+  flex:1;min-width:140px;text-decoration:none;background:#fff;border:1px solid #E4EBEE;
+  border-radius:14px;padding:12px 16px;color:var(--ink);
+}
+.chapternav a:hover{border-color:var(--sky-bright);}
+.chapternav .dir{font-size:.75rem;font-weight:800;color:var(--leaf-teal);}
+.chapternav .lbl{font-weight:800;}
+.chapternav a.next{text-align:right;}
+
+.quiz-cta{
+  margin-top:20px;background:linear-gradient(180deg,#FFF6E4,#FCEFD6);
+  border:2px solid var(--sun-gold);border-radius:18px;padding:20px 22px;text-align:center;
+}
+.quiz-cta h3{margin:0 0 6px;color:#7A4A0A;}
+.quiz-cta p{margin:0 0 14px;font-weight:700;color:#8A5B18;}
+
+footer.note{text-align:center;color:#E7F1F5;font-size:.78rem;margin-top:26px;line-height:1.6;}
+footer.note a{color:#fff;font-weight:700;}
+
+@media (max-width:480px){
+  header.site{flex-direction:column;align-items:flex-start;}
+  .panel{padding:20px 16px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="index.html">🦅 The Eyes of the Eagle</a>
+  <nav>
+      <a data-all-books href="../index.html">All books</a>
+      <a data-lang-zh href="zh/index.html" lang="zh-Hant" style="background:#fff;color:#1B4B66;border:none;">繁體</a>
+      <a data-lang-zhs href="zh-hans/index.html" lang="zh-Hans" style="background:#fff;color:#1B4B66;border:none;">简体</a>
+    <a href="index.html">Read the Book</a>
+    <a class="quiz" href="fly.html">🦅 Fly to get stars</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p class="by">A story by Chris Kuo</p>
+  <h1>The Eyes of the <em>Eagle</em></h1>
+  <p class="subtitle">See the Glory</p>
+  <p class="lede">An illustrated retelling of the life of Jesus, seen through the eyes of a bald eagle over Galilee — for readers in grades 1&ndash;6.</p>
+  <div class="actions">
+    <a class="btn" href="chapters/chapter-01.html">Begin Reading</a>
+    <a class="btn secondary" href="fly.html">🦅 Fly to get stars</a>
+  </div>
+</div>
+
+<div class="panel">
+  <p class="eyebrow">CONTENTS</p>
+  <h2 style="margin:0 0 4px;color:var(--sky-deep);">12 chapters</h2>
+  <div class="toc-grid">
+    <a class="toc-card" href="chapters/chapter-01.html">
+      <div class="n">Chapter 1</div>
+      <div class="t">Spiritual Vision</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-02.html">
+      <div class="n">Chapter 2</div>
+      <div class="t">He Called My Name</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-03.html">
+      <div class="n">Chapter 3</div>
+      <div class="t">The Story of Centurion</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-04.html">
+      <div class="n">Chapter 4</div>
+      <div class="t">A Little Boy's Lunch Bag</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-05.html">
+      <div class="n">Chapter 5</div>
+      <div class="t">The Wind and the Sea Were Still</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-06.html">
+      <div class="n">Chapter 6</div>
+      <div class="t">Strange Humans</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-07.html">
+      <div class="n">Chapter 7</div>
+      <div class="t">My Master Was Crucified</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-08.html">
+      <div class="n">Chapter 8</div>
+      <div class="t">He Rose from the Dead</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-09.html">
+      <div class="n">Chapter 9</div>
+      <div class="t">Centurion's Change</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-10.html">
+      <div class="n">Chapter 10</div>
+      <div class="t">Stephen Is Stoned to Death</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-11.html">
+      <div class="n">Chapter 11</div>
+      <div class="t">Walk With Him Two Miles</div>
+    </a>
+<a class="toc-card" href="chapters/chapter-12.html">
+      <div class="n">Chapter 12</div>
+      <div class="t">The Throne in Heaven</div>
+    </a>
+
+  </div>
+</div>
+
+<div class="quiz-cta">
+  <h3>🌟 Ready to test what you remember?</h3>
+  <p>Log in with a reading name and a secret code to answer questions, earn stars, and collect points as you read.</p>
+  <a class="btn" href="fly.html">Fly to get stars</a>
+</div>
+<footer class="note">The Eyes of the Eagle: See the Glory · by Chris Kuo</footer>
+</div>
+</body>
+</html>

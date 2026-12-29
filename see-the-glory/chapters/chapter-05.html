@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wind and the Sea Were Still — Chapter 05 of 12 — The Eyes of the Eagle</title>
+<meta name="description" content="An illustrated retelling of the life of Jesus, seen through the eyes of a bald eagle over Galilee — by Chris Kuo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-deep:#1B4B66; --sky-bright:#3E86A0; --sun-gold:#F2A93B;
+  --cloud:#F7F9FB; --ink:#1E2A32; --leaf-teal:#2E8B7E; --danger:#C25B4A;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;font-family:'Nunito',sans-serif;color:var(--ink);
+  background:linear-gradient(180deg, var(--sky-deep) 0%, var(--sky-bright) 55%, #7FB8C9 100%);
+  min-height:100vh;
+}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;}
+a{color:inherit;}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 60px;}
+header.site{
+  display:flex;align-items:center;justify-content:space-between;
+  color:#fff;margin-bottom:18px;flex-wrap:wrap;gap:10px;
+}
+header.site a.brand{font-family:'Baloo 2';font-weight:700;font-size:1.15rem;text-decoration:none;color:#fff;}
+header.site nav a{
+  color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;
+  background:rgba(10,30,40,.28);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:8px 16px;margin-left:8px;display:inline-block;
+}
+header.site nav a.quiz{background:var(--sun-gold);color:#4A2E00;border:none;}
+
+.panel{background:var(--cloud);border-radius:24px;padding:28px 26px 24px;box-shadow:0 10px 0 rgba(10,40,55,.28);}
+.panel + .panel{margin-top:18px;}
+.eyebrow{font-weight:800;color:var(--leaf-teal);font-size:.78rem;letter-spacing:.4px;margin:0 0 6px;}
+
+/* hero (landing page only) */
+.hero{text-align:center;color:#fff;padding:30px 10px 10px;}
+.hero .by{font-weight:700;opacity:.85;font-size:.9rem;}
+.hero h1{font-size:2.1rem;margin:6px 0 4px;}
+.hero h1 em{font-style:italic;}
+.hero .subtitle{font-size:1.2rem;font-weight:700;opacity:.95;margin:0 0 18px;}
+.hero p.lede{max-width:56ch;margin:0 auto 22px;line-height:1.7;font-weight:600;opacity:.95;}
+.hero .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;}
+
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:14px;}
+.toc-card{
+  display:block;text-decoration:none;background:#fff;border-radius:14px;padding:14px 16px;
+  border:1px solid #E4EBEE;color:var(--ink);
+}
+.toc-card:hover{border-color:var(--sky-bright);}
+.toc-card .n{font-family:'Baloo 2';color:var(--sky-deep);font-weight:700;font-size:.85rem;}
+.toc-card .t{font-weight:800;margin-top:2px;}
+
+button, a.btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1rem;
+  border:none;border-radius:999px;padding:12px 26px;cursor:pointer;
+  background:var(--sun-gold);color:#4A2E00;box-shadow:0 4px 0 #C9852A;
+  text-decoration:none;display:inline-block;
+}
+a.btn.secondary{background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.7);}
+
+/* chapter reading page */
+.chapter-text{font-size:1.08rem;line-height:1.75;}
+.chapter-text p{margin:0 0 14px;}
+.chapter-text p:last-child{margin-bottom:0;}
+.chapter-text img.chapter-illustration{width:100%;height:auto;border-radius:12px;margin:16px 0;border:1px solid #E4EBEE;display:block;}
+.chapter-text hr.scene-break{border:none;text-align:center;margin:22px 0;height:1.2em;color:var(--sky-bright);font-size:1.1rem;letter-spacing:10px;}
+.chapter-text hr.scene-break::before{content:"\2022 \2022 \2022";}
+.chapter-text blockquote{margin:16px 8px;padding:12px 18px;border-left:4px solid var(--sun-gold);background:#FCF6E8;border-radius:0 10px 10px 0;font-style:italic;font-weight:700;color:#5C4419;}
+
+.chapternav{display:flex;justify-content:space-between;gap:10px;margin-top:8px;flex-wrap:wrap;}
+.chapternav a{
+  flex:1;min-width:140px;text-decoration:none;background:#fff;border:1px solid #E4EBEE;
+  border-radius:14px;padding:12px 16px;color:var(--ink);
+}
+.chapternav a:hover{border-color:var(--sky-bright);}
+.chapternav .dir{font-size:.75rem;font-weight:800;color:var(--leaf-teal);}
+.chapternav .lbl{font-weight:800;}
+.chapternav a.next{text-align:right;}
+
+.quiz-cta{
+  margin-top:20px;background:linear-gradient(180deg,#FFF6E4,#FCEFD6);
+  border:2px solid var(--sun-gold);border-radius:18px;padding:20px 22px;text-align:center;
+}
+.quiz-cta h3{margin:0 0 6px;color:#7A4A0A;}
+.quiz-cta p{margin:0 0 14px;font-weight:700;color:#8A5B18;}
+
+footer.note{text-align:center;color:#E7F1F5;font-size:.78rem;margin-top:26px;line-height:1.6;}
+footer.note a{color:#fff;font-weight:700;}
+
+@media (max-width:480px){
+  header.site{flex-direction:column;align-items:flex-start;}
+  .panel{padding:20px 16px;}
+}
+
+.read-aloud{
+  background:#fff;border:1px solid #E4EBEE;border-radius:14px;
+  padding:12px 16px;margin:0 0 18px;display:flex;align-items:center;
+  gap:10px;flex-wrap:wrap;
+}
+.read-aloud .ra-btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:.85rem;
+  border:none;border-radius:999px;padding:8px 16px;cursor:pointer;
+  background:var(--sun-gold);color:#4A2E00;box-shadow:0 3px 0 #C9852A;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.read-aloud .ra-btn:hover{transform:translateY(-1px);}
+.read-aloud .ra-btn:active{transform:translateY(1px);box-shadow:0 1px 0 #C9852A;}
+.read-aloud .ra-btn.secondary{background:transparent;color:var(--sky-deep);box-shadow:none;border:2px solid #DCE5E9;}
+.read-aloud .ra-btn:disabled{opacity:.45;cursor:not-allowed;transform:none;}
+.read-aloud select{
+  font-family:'Nunito';font-size:.82rem;font-weight:600;color:var(--ink);
+  border:2px solid #DCE5E9;border-radius:10px;padding:6px 8px;max-width:180px;
+}
+.read-aloud .ra-speed{display:flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;color:var(--sky-deep);}
+.read-aloud .ra-speed input{accent-color:var(--sun-gold);}
+.read-aloud .ra-status{font-size:.78rem;color:#6C808A;font-weight:700;margin-left:auto;}
+.read-aloud .ra-unsupported{font-size:.85rem;color:#6C808A;font-weight:600;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="../index.html">🦅 The Eyes of the Eagle</a>
+  <nav>
+      <a data-all-books href="../../index.html">All books</a>
+      <a data-lang-zh href="../zh/chapters/chapter-05.html" lang="zh-Hant" style="background:#fff;color:#1B4B66;border:none;">繁體</a>
+      <a data-lang-zhs href="../zh-hans/chapters/chapter-05.html" lang="zh-Hans" style="background:#fff;color:#1B4B66;border:none;">简体</a>
+    <a href="../index.html">Read the Book</a>
+    <a class="quiz" href="../fly.html">🦅 Fly to get stars</a>
+  </nav>
+</header>
+
+<div class="panel">
+  <p class="eyebrow">CHAPTER 05 OF 12</p>
+  <h1 style="margin:0 0 16px;color:var(--sky-deep);">The Wind and the Sea Were Still</h1>
+  <div class="read-aloud" id="readAloud">
+    <button class="ra-btn" id="raPlay">▶️ Read aloud</button>
+    <button class="ra-btn secondary" id="raPause" disabled>⏸️ Pause</button>
+    <button class="ra-btn secondary" id="raStop" disabled>⏹️ Stop</button>
+    <select id="raVoice" title="Choose a voice"></select>
+    <label class="ra-speed">Speed
+      <input type="range" id="raSpeed" min="0.6" max="1.2" step="0.1" value="0.9">
+    </label>
+    <span class="ra-status" id="raStatus"></span>
+  </div>
+  <div class="chapter-text">
+    <img class="chapter-illustration" src="../images/ch05/ch05_fig1.jpg" alt="Illustration for Chapter 5" loading="lazy">
+<p>My Master and His disciples got into a boat to travel to another village. That day, the wind and the waves had a little quarrel.</p>
+<p>They seemed to be arguing over a question that mattered greatly to them: Who was moving the clouds across the sky—the wind or the waves? Perhaps the afternoon had been too quiet and they were simply bored. The wind blew again and again from the mountaintops toward the sea, while the waves refused to be outdone. One wave after another rose up and rushed toward the wind.</p>
+<p>My eagle companions came flying over as well. We spread our wings and soared above the wind and the waves.</p>
+<p>But gradually, the sky began to change. The bright sky slowly disappeared beneath the clouds. The golden light of the setting sun faded little by little. The sky turned gray. Then dark gray. In the distance, the clouds piled higher and higher, like mountains of darkness rising upon the horizon. The wind began to blow harder.</p>
+<p>Then, suddenly, wave after wave rose upon the sea. The wind roared. The whole sea seemed to turn upside down. The birds along the shore became frightened. The deer on the hills scattered. Even the fish beneath the water fled in confusion.</p>
+<p>The little game between the wind and the waves continued, again and again, while the boat was tossed violently upon the sea. Some of my Master's disciples were experienced fishermen. They knew the sea. They knew boats. They knew storms. Yet even they became afraid. The fishermen cried out,</p>
+<p>“We are going to drown!”</p>
+<p>One of them went into the boat and woke my Master.</p>
+<p>“Lord, save us!”</p>
+<p>My Master awoke. He looked at them and said,</p>
+<p>“Why are you so afraid? Do you still have no faith?”</p>
+<p>Then He stood and rebuked the wind and the waves.</p>
+<p>“Quiet! Be still!”</p>
+<p>Immediately, the wind stopped.</p>
+<p>The waves became still.</p>
+<p>The whole sea fell silent. It was like the moment a teacher walks into a classroom and all the children suddenly stop talking.</p>
+<p>The fishermen stared at Him in amazement.</p>
+<p>“Who is this?” they asked.</p>
+<p>“Even the wind and the waves obey Him!”</p>
+<p>The little quarrel between the wind and the waves had certainly made the afternoon more interesting.</p>
+<p>But I was even more proud of my Master. He had shown them that He was Lord over all creation. He spoke only a few words, and the wind and the waves became still.</p>
+<p>For us eagles, that was enough. We saw the wind and the waves obey Him, and we knew that He was Lord over all things. But you human beings are very different. You seem to need Him to show you before you are willing to believe.</p>
+<p>Human beings really are strange.</p>
+<p>When a storm comes, we simply fly away.</p>
+  </div>
+</div>
+
+<div class="quiz-cta">
+  <h3>🌟 Finished this chapter?</h3>
+  <p>Fly over and answer five questions about "The Wind and the Sea Were Still" to earn stars!</p>
+  <a class="btn" href="../fly.html?ch=5">Fly to get stars</a>
+</div>
+
+<div class="chapternav">
+  <a class="prev" href="chapter-04.html"><div class="dir">&larr; Previous</div><div class="lbl">A Little Boy's Lunch Bag</div></a>
+  <a class="next" href="chapter-06.html"><div class="dir">Next &rarr;</div><div class="lbl">Strange Humans</div></a>
+</div>
+<footer class="note">The Eyes of the Eagle: See the Glory · by Chris Kuo</footer>
+</div>
+<script>
+(function(){
+  var btnPlay = document.getElementById('raPlay');
+  var btnPause = document.getElementById('raPause');
+  var btnStop = document.getElementById('raStop');
+  var voiceSelect = document.getElementById('raVoice');
+  var speedInput = document.getElementById('raSpeed');
+  var status = document.getElementById('raStatus');
+  var bar = document.getElementById('readAloud');
+
+  if(!('speechSynthesis' in window)){
+    bar.innerHTML = '<span class="ra-unsupported">Read-aloud isn\'t supported in this browser. Try Chrome, Safari, or Edge.</span>';
+    return;
+  }
+
+  var textEl = document.querySelector('.chapter-text');
+  var chapterText = textEl.innerText || textEl.textContent;
+  var utterance = null;
+  var voices = [];
+
+  function populateVoices(){
+    voices = window.speechSynthesis.getVoices().filter(function(v){ return v.lang.indexOf('en') === 0; });
+    if(voices.length === 0) voices = window.speechSynthesis.getVoices();
+    voiceSelect.innerHTML = '';
+    voices.forEach(function(v, i){
+      var opt = document.createElement('option');
+      opt.value = i;
+      opt.textContent = v.name + (v.lang ? ' (' + v.lang + ')' : '');
+      voiceSelect.appendChild(opt);
+    });
+    var preferredIdx = voices.findIndex(function(v){
+      return /Samantha|Google US English|Microsoft Aria|Natural/i.test(v.name);
+    });
+    if(preferredIdx >= 0) voiceSelect.value = preferredIdx;
+  }
+  populateVoices();
+  if(window.speechSynthesis.onvoiceschanged !== undefined){
+    window.speechSynthesis.onvoiceschanged = populateVoices;
+  }
+
+  function setPlayingUI(playing, paused){
+    btnPlay.disabled = playing && !paused;
+    btnPause.disabled = !playing;
+    btnStop.disabled = !playing;
+    btnPause.textContent = paused ? '▶️ Resume' : '⏸️ Pause';
+    status.textContent = playing ? (paused ? 'Paused' : 'Reading…') : '';
+  }
+
+  btnPlay.addEventListener('click', function(){
+    window.speechSynthesis.cancel();
+    utterance = new SpeechSynthesisUtterance(chapterText);
+    var idx = parseInt(voiceSelect.value, 10);
+    if(voices[idx]) utterance.voice = voices[idx];
+    utterance.rate = parseFloat(speedInput.value);
+    utterance.onend = function(){ setPlayingUI(false, false); };
+    utterance.onerror = function(){ setPlayingUI(false, false); };
+    window.speechSynthesis.speak(utterance);
+    setPlayingUI(true, false);
+  });
+
+  btnPause.addEventListener('click', function(){
+    if(window.speechSynthesis.paused){
+      window.speechSynthesis.resume();
+      setPlayingUI(true, false);
+    } else {
+      window.speechSynthesis.pause();
+      setPlayingUI(true, true);
+    }
+  });
+
+  btnStop.addEventListener('click', function(){
+    window.speechSynthesis.cancel();
+    setPlayingUI(false, false);
+  });
+
+  window.addEventListener('beforeunload', function(){
+    window.speechSynthesis.cancel();
+  });
+})();
+</script>
+</body>
+</html>
