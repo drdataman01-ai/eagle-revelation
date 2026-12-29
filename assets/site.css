@@ -34,7 +34,7 @@ main,.soon{flex:1 0 auto;width:100%}
 .sky>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 28%;z-index:-2}
 .sky::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(38,18,32,.78),rgba(38,18,32,0) 90px),linear-gradient(90deg,rgba(38,18,32,.82),rgba(38,18,32,.45) 48%,rgba(38,18,32,0) 74%),linear-gradient(0deg,#33202b,rgba(51,32,43,0) 32%)}
 .sky .say{margin-block:auto;padding-block:36px 72px}
-.sky h1{font-size:clamp(2.5rem,6vw,4.4rem);max-width:10ch}
+.sky h1{font-size:clamp(2.5rem,6vw,4.4rem);max-width:13ch}
 .sky p{font-size:1.2rem;max-width:33ch;margin:18px 0 26px}
 .home{--deep:#33202b;--accent:#ffb066}
 .home #books{background:var(--deep);color:#fff3e8}
@@ -54,7 +54,7 @@ a.cover:hover{transform:translateY(-5px)}
 .shelf li a{text-decoration:none;display:block}
 .shelf strong{display:block;font:600 1.05rem/1.25 var(--serif);margin-top:14px}
 .shelf span{color:#e2c4b6;font-size:.95rem}
-.about{padding-block:56px 72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,72px)}
+.about{padding-block:56px 72px}
 .about p{max-width:58ch}
 
 /* a book's front page */
@@ -108,6 +108,7 @@ a.cover:hover{transform:translateY(-5px)}
 .turn .n{text-align:right;grid-column:2}
 footer{background:var(--deep);color:#f3dfd5;padding-block:28px;font-size:.95rem}
 footer p{margin:0 0 6px;max-width:80ch}
+footer a{color:inherit;display:inline-block;padding-block:8px}
 
 /* questions and the game */
 .play{padding-block:28px 64px}
@@ -149,7 +150,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 .field input{min-height:48px;font-size:17px;padding:8px 12px;border:1px solid #a99;border-radius:6px;background:#fff;color:var(--ink)}
 
 @media(max-width:900px){
- .two,.about{grid-template-columns:minmax(0,1fr)}
+ .two{grid-template-columns:minmax(0,1fr)}
  .shelf ul{grid-template-columns:repeat(3,minmax(0,1fr))}
  .game{grid-template-columns:minmax(0,1fr)}
 }
