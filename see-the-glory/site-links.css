@@ -1,0 +1,9 @@
+/* The line at the very top of the first book's pages: home, and the three reader links. */
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@600&family=Source+Serif+4:ital,wght@1,600&display=swap");
+.sitelinks{display:flex;flex-wrap:wrap;gap:0 22px;box-sizing:border-box;width:100%;margin:0;padding:6px max(20px,3vw);background:#33202b;font:600 17px/1.5 "Source Sans 3","Noto Sans TC","Noto Sans SC","PingFang TC",system-ui,sans-serif}
+.sitelinks a{color:#fff6ee;text-decoration:none;padding:6px 0}
+.sitelinks a:hover{text-decoration:underline;text-underline-offset:4px}
+.sitelinks a:first-child{margin-right:auto;font:italic 600 1.15rem/1.4 "Source Serif 4",Georgia,serif}
+@media(max-width:680px){.sitelinks a:first-child{width:100%}}
+@media print{.sitelinks{display:none}}
+.sitelinks.inset{width:auto;margin:-24px -16px 24px} /* the game page has space around its edge */
