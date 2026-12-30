@@ -149,3 +149,7 @@ html:lang(zh-Hant) body.frl{font-size:1.18rem}
 .frl .head p{font-size:17px;font-weight:600}
 .frl footer{font-size:1.05rem;line-height:1.6}
 .frl :is(figcaption,.cap,.notes){font-size:.95rem}
+
+/* The three reader links at the very top (Chris, Dec 30, 2026) */
+.frl .strip{display:flex;flex-wrap:wrap;gap:0 22px}.frl .strip a{padding:6px 0}.frl .strip a:first-child{margin-right:auto}.frl .strip [aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media(max-width:700px){.frl .strip a:first-child{width:100%}}
