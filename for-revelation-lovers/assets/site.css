@@ -130,3 +130,22 @@ html:lang(zh-Hant) :is(h1,h2,h3,.lab,.lane span,.btn){word-break:keep-all;overfl
 @media(min-width:701px){html:lang(zh-Hant) .stack th{min-width:3.6em}}
 .pager a:only-child{text-align:left}
 @media(max-width:700px){.stack.two tr:has(td:first-child) td::before{content:attr(data-l)!important;display:block!important}}
+
+/* Same fonts and sizes as the eagle website (Chris, Dec 30, 2026). Only for the for-revelation-lovers pages. */
+.frl{--h:"Source Sans 3","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--t:"Source Serif 4","Noto Serif TC","Songti TC",Georgia,serif;font-size:1.18rem;line-height:1.72}
+html:lang(zh-Hant) body.frl{font-size:1.18rem}
+.frl :is(h1,h2,h3,.big){font-family:var(--t);font-weight:700}
+.frl :is(.head h1,.hero h1){font-size:clamp(2.1rem,5.5vw,3.2rem);font-weight:700}
+.frl :is(.hread,.bookband) h2:not(.big){font-size:2rem}
+.frl .gos h2,.frl .bookband .big{font-size:2rem;font-weight:700}
+.frl article h2{font-size:1.4rem;font-weight:700}.frl article h3{font-size:1.2rem}.frl .notes h2{font-size:1.15rem}
+.frl :is(li a b,.chs b){font-family:var(--t);font-weight:600}
+.frl .hread li a b{font-size:1.45rem;line-height:1.2}
+.frl .hread li a{font-family:var(--h);font-size:17px;line-height:1.6}
+.frl .hero p{font-size:1.2rem}
+.frl header{font-size:17px}.frl header nav a{font-weight:600}
+.frl .brand{font:italic 600 1.15rem/1.2 var(--t)}html:lang(zh-Hant) .frl .brand{font-style:normal}
+.frl .strip{font-size:17px;font-weight:600}
+.frl .head p{font-size:17px;font-weight:600}
+.frl footer{font-size:1.05rem;line-height:1.6}
+.frl :is(figcaption,.cap,.notes){font-size:.95rem}
