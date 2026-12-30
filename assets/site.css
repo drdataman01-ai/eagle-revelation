@@ -95,6 +95,9 @@ a.cover:hover{transform:translateY(-5px)}
 .read .break{text-align:center;color:var(--soft);letter-spacing:.7em;margin:1.7em 0;padding-left:.7em}
 .read figure{margin:1.8em calc((100% - min(860px,100vw - 40px))/2)}
 .read figure img{width:100%}
+.read figure.small{margin-inline:auto;max-width:560px}.read figure.tall{margin-inline:auto;max-width:280px}
+.read :is(h1,h2)[id]{scroll-margin-top:20px}
+:lang(zh-Hant) .read{line-height:1.9}:lang(zh-Hant) .read blockquote{font-style:normal}
 .read figcaption{font:.95rem/1.5 var(--sans);color:var(--soft);margin-top:8px;text-align:center}
 .read .footnote-ref{text-decoration:none;font:600 .72em var(--sans);color:#8d3f2a;padding:0 .2em}
 .read .footnote-ref sup{line-height:0}
